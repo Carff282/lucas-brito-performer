@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lucas Brito — Personal Trainer. Hipertrofia, TAF, musculação para idosos e recuperação de lesões." />
+  <title>Lucas Brito | Personal Trainer & Preparador Físico</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: '#c9a84c',
+            'gold-hover': '#b8943e',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-[#0a0a0a] text-white font-sans overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="#hero" class="flex items-center gap-3" aria-label="Lucas Brito — Início">
+        <div class="w-10 h-10 rounded-full border-2 border-gold overflow-hidden flex-shrink-0">
+          <img src="./assets/IMG_8060.JPG" alt="Logo Lucas Brito" class="w-full h-full object-cover" />
+        </div>
+        <div class="leading-tight">
+          <span class="block text-sm font-bold text-white">Lucas Brito</span>
+          <span class="block text-[10px] font-medium text-gold uppercase tracking-widest">Personal Trainer</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8" aria-label="Navegação principal">
+        <a href="#sobre"       class="nav-link">Sobre</a>
+        <a href="#metodologia" class="nav-link">Método</a>
+        <a href="#programas"   class="nav-link">Programas</a>
+        <a href="#resultados"  class="nav-link">Resultados</a>
+        <a href="#faq"         class="nav-link">FAQ</a>
+        <a href="https://wa.link/ybvk63."
+           target="_blank" rel="noopener"
+           class="px-5 py-2 bg-gold text-black text-xs font-bold uppercase tracking-wider rounded-full hover:bg-gold-hover transition-colors">
+          Falar Agora
+        </a>
+      </nav>
+
+      <button id="menu-btn" type="button" class="md:hidden w-10 h-10 flex items-center justify-center text-white"
+              aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <nav id="mobile-menu" class="hidden md:hidden bg-[#0f0f0f] border-t border-[#222] px-4 py-6">
+      <ul class="flex flex-col gap-4">
+        <li><a href="#sobre"       class="mobile-nav-link block text-sm font-semibold text-gray-300 hover:text-gold transition-colors">Sobre</a></li>
+        <li><a href="#metodologia" class="mobile-nav-link block text-sm font-semibold text-gray-300 hover:text-gold transition-colors">Método</a></li>
+        <li><a href="#programas"   class="mobile-nav-link block text-sm font-semibold text-gray-300 hover:text-gold transition-colors">Programas</a></li>
+        <li><a href="#resultados"  class="mobile-nav-link block text-sm font-semibold text-gray-300 hover:text-gold transition-colors">Resultados</a></li>
+        <li><a href="#faq"         class="mobile-nav-link block text-sm font-semibold text-gray-300 hover:text-gold transition-colors">FAQ</a></li>
+        <li>
+          <a href="https://wa.link/ybvk63" target="_blank" rel="noopener"
+             class="mobile-nav-link inline-block mt-2 px-6 py-3 bg-gold text-black text-sm font-bold rounded-full">
+            <i class="fa-brands fa-whatsapp mr-2"></i>Falar com Lucas
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+      <img src="./assets/IMG_8061.JPG" alt="Lucas Brito Personal Trainer"
+           class="absolute inset-0 w-full h-full object-cover object-center" fetchpriority="high" />
+      <div class="hero-gradient absolute inset-0"></div>
+
+      <div class="relative z-10 max-w-6xl mx-auto px-4 pt-32 pb-24 text-center">
+
+        <h1 class="text-4xl sm:text-5xl lg:text-7xl font-black leading-tight mb-6 tracking-tight"
+            data-aos="fade-up" data-aos-delay="100">
+          Pare de Treinar<br />
+          <span class="text-gold">no Escuro.</span><br />
+          Evolua com Método.
+        </h1>
+
+        <p class="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed"
+           data-aos="fade-up" data-aos-delay="200">
+          Personal Trainer especialista em hipertrofia, TAF e musculação para idosos.
+          Acompanhamento real, plano individualizado e resultado que você mede — não imagina.
+        </p>
+
+        <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/5 border border-white/10 rounded-full text-xs font-semibold text-gold uppercase tracking-widest mb-8"
+             data-aos="fade-down">
+          <span class="w-2 h-2 bg-gold rounded-full animate-pulse"></span>
+          CREF 007206-G/MA · Online & Presencial
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center mb-20"
+             data-aos="fade-up" data-aos-delay="300">
+          <a href="https://wa.link/ybvk63"
+             target="_blank" rel="noopener"
+             class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-gold text-black font-bold text-sm uppercase tracking-wider rounded-full hover:bg-gold-hover transition-all hover:-translate-y-0.5 shadow-lg">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            Quero Meu Plano Agora
+          </a>
+          <a href="#programas"
+             class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/20 text-white font-semibold text-sm uppercase tracking-wider rounded-full hover:border-gold hover:text-gold transition-all">
+            Ver Programas <i class="fa-solid fa-arrow-down text-xs"></i>
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-2 md:grid-cols-4 max-w-3xl mx-auto bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden"
+             data-aos="fade-up" data-aos-delay="400">
+          <div class="py-6 px-4 text-center border-r border-white/10">
+            <div class="text-3xl font-black text-gold">+<span data-count="100">100</span></div>
+            <div class="text-xs text-gray-400 mt-1 uppercase tracking-wide">Alunos Transformados</div>
+          </div>
+          <div class="py-6 px-4 text-center border-r border-white/10">
+            <div class="text-3xl font-black text-gold">2x</div>
+            <div class="text-xs text-gray-400 mt-1 uppercase tracking-wide">Online & Presencial</div>
+          </div>
+          <div class="py-6 px-4 text-center border-r border-white/10">
+            <div class="text-3xl font-black text-gold"><span data-count="4">4</span>+</div>
+            <div class="text-xs text-gray-400 mt-1 uppercase tracking-wide">Anos de Experiência</div>
+          </div>
+          <div class="py-6 px-4 text-center">
+            <div class="text-3xl font-black text-gold">100%</div>
+            <div class="text-xs text-gray-400 mt-1 uppercase tracking-wide">Personalizado</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-bounce absolute bottom-8 left-1/2 text-white/40" aria-hidden="true">
+        <i class="fa-solid fa-chevron-down text-xl"></i>
+      </div>
+    </section>
+
+    <!-- PROBLEMA -->
+    <section id="problema" class="py-24 bg-[#0a0a0a]">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16" data-aos="fade-up">
+          <p class="text-xs font-bold text-gold uppercase tracking-widest mb-3">Você se identifica?</p>
+          <h2 class="text-3xl sm:text-4xl font-black mb-4">Por Que Você Ainda Não Está Evoluindo</h2>
+          <div class="gold-divider"></div>
+          <p class="mt-6 text-gray-400 max-w-xl mx-auto">Treinar muito não é o problema. Treinar sem direção é.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="problema-card bg-[#111] rounded-2xl p-8 border border-[#222]" data-aos="fade-up" data-aos-delay="100">
+            <div class="w-14 h-14 rounded-xl bg-gold/10 flex items-center justify-center mb-6">
+              <i class="fa-solid fa-chart-line text-gold text-2xl"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-3">Sem Resultado Consistente</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Meses de academia sem ver diferença no espelho. O problema não é falta de esforço — é falta de método. Esforço sem estratégia é desperdício.</p>
+          </div>
+          <div class="problema-card bg-[#111] rounded-2xl p-8 border border-[#222]" data-aos="fade-up" data-aos-delay="200">
+            <div class="w-14 h-14 rounded-xl bg-gold/10 flex items-center justify-center mb-6">
+              <i class="fa-solid fa-clone text-gold text-2xl"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-3">Treino Genérico da Internet</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Copiar treino de influencer não funciona. Seu corpo tem histórico, limitações e objetivos únicos. Plano genérico gera resultado genérico — ou nenhum.</p>
+          </div>
+          <div class="problema-card bg-[#111] rounded-2xl p-8 border border-[#222]" data-aos="fade-up" data-aos-delay="300">
+            <div class="w-14 h-14 rounded-xl bg-gold/10 flex items-center justify-center mb-6">
+              <i class="fa-solid fa-triangle-exclamation text-gold text-2xl"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-3">Medo de Se Machucar</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Execução errada não constrói músculo, destrói articulação. Sem supervisão adequada, o risco aumenta a cada série mal feita.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="py-24 bg-[#0f0f0f]">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+          <div class="relative" data-aos="fade-right">
+            <div class="relative rounded-2xl overflow-hidden aspect-[3/4] max-w-sm mx-auto lg:max-w-none">
+              <img src="./assets/IMG_8059.JPG" alt="Lucas Brito Personal Trainer"
+                   class="bio-img w-full h-full object-cover object-top" loading="lazy" decoding="async" />
+              <div class="bio-image-overlay absolute inset-0"></div>
+            </div>
+            <div class="absolute -bottom-4 -right-4 bg-gold text-black rounded-2xl px-5 py-3 shadow-xl">
+              <div class="text-2xl font-black">4+</div>
+              <div class="text-xs font-bold uppercase tracking-wide">Anos de Experiência</div>
+            </div>
+          </div>
+
+          <div data-aos="fade-left" data-aos-delay="150">
+            <p class="text-xs font-bold text-gold uppercase tracking-widest mb-3">Conheça o profissional</p>
+            <h2 class="text-3xl sm:text-4xl font-black mb-2">Treinei para entender o corpo.</h2>
+            <h2 class="text-3xl sm:text-4xl font-black text-gold mb-6">Fiquei para transformar o seu.</h2>
+            <p class="text-gray-400 leading-relaxed mb-4">
+              Comecei no esporte por paixão e fui ficando por propósito. O que realmente transforma uma pessoa não é o treino mais pesado — é o treino mais inteligente.
+            </p>
+            <p class="text-gray-400 leading-relaxed mb-8">
+              Sou bacharel em Educação Física, personal trainer, preparador físico e professor de natação. Trabalho com avaliação individualizada, periodização séria e acompanhamento de cada detalhe. Atendo presencial e online.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-8">
+              <span class="credential-pill"><i class="fa-solid fa-graduation-cap"></i> Bacharel em Ed. Física</span>
+              <span class="credential-pill"><i class="fa-solid fa-dumbbell"></i> Personal Trainer</span>
+              <span class="credential-pill"><i class="fa-solid fa-person-running"></i> Preparador Físico</span>
+              <span class="credential-pill"><i class="fa-solid fa-person-swimming"></i> Prof. de Natação</span>
+              <span class="credential-pill"><i class="fa-solid fa-id-card"></i> CREF 007206-G/MA</span>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://www.instagram.com/lucasbrito_98/" target="_blank" rel="noopener"
+                 class="social-btn-instagram inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-pink-600 to-purple-600 text-white text-sm font-semibold rounded-full">
+                <i class="fa-brands fa-instagram"></i> @lucasbrito_98
+              </a>
+              <a href="https://www.instagram.com/lb.performace/" target="_blank" rel="noopener"
+                 class="social-btn-instagram inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-purple-600 to-indigo-600 text-white text-sm font-semibold rounded-full">
+                <i class="fa-brands fa-instagram"></i> @lb.performace
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METODOLOGIA -->
+    <section id="metodologia" class="py-24 bg-[#0a0a0a]">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16" data-aos="fade-up">
+          <p class="text-xs font-bold text-gold uppercase tracking-widest mb-3">Como funciona</p>
+          <h2 class="text-3xl sm:text-4xl font-black mb-4">O Método LB Performance</h2>
+          <div class="gold-divider"></div>
+          <p class="mt-6 text-gray-400 max-w-xl mx-auto">Não é sobre treinar mais. É sobre treinar certo.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 mb-12">
+          <div class="metodologia-card bg-[#111] border border-[#222] rounded-2xl p-8 text-center" data-aos="fade-up" data-aos-delay="100">
+            <div class="metodologia-icon w-16 h-16 rounded-2xl bg-gold/10 border border-gold/20 flex items-center justify-center mx-auto mb-6">
+              <i class="fa-solid fa-clipboard-list text-gold text-2xl"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-3">Treino Personalizado</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Anamnese completa, periodização inteligente e progressão de carga planejada. Nenhum aluno recebe o mesmo treino.</p>
+          </div>
+          <div class="metodologia-card bg-[#111] border border-[#222] rounded-2xl p-8 text-center" data-aos="fade-up" data-aos-delay="200">
+            <div class="metodologia-icon w-16 h-16 rounded-2xl bg-gold/10 border border-gold/20 flex items-center justify-center mx-auto mb-6">
+              <i class="fa-solid fa-eye text-gold text-2xl"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-3">Acompanhamento Real</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Correção de execução, ajuste de intensidade e estratégia individual a cada fase do processo. Você nunca treina sozinho.</p>
+          </div>
+          <div class="metodologia-card bg-[#111] border border-[#222] rounded-2xl p-8 text-center" data-aos="fade-up" data-aos-delay="300">
+            <div class="metodologia-icon w-16 h-16 rounded-2xl bg-gold/10 border border-gold/20 flex items-center justify-center mx-auto mb-6">
+              <i class="fa-solid fa-trophy text-gold text-2xl"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-3">Resultados com Constância</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">O resultado não vem do treino mais intenso, vem do mais consistente. Aqui você aprende a construir esse hábito para a vida.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMAS -->
+    <section id="programas" class="py-24 bg-[#0f0f0f]">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16" data-aos="fade-up">
+          <p class="text-xs font-bold text-gold uppercase tracking-widest mb-3">Para cada objetivo</p>
+          <h2 class="text-3xl sm:text-4xl font-black mb-4">Qual é o Seu Objetivo?</h2>
+          <div class="gold-divider"></div>
+          <p class="mt-6 text-gray-400 max-w-xl mx-auto">Cada programa é construído em torno do seu objetivo, do seu corpo e da sua rotina.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+          <div class="bg-[#111] border border-[#222] rounded-2xl p-8 hover:border-gold/40 transition-colors" data-aos="fade-up" data-aos-delay="100">
+            <div class="w-14 h-14 rounded-xl bg-gold/10 flex items-center justify-center mb-6">
+              <i class="fa-solid fa-dumbbell text-gold text-2xl"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-3">Hipertrofia</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">Massa muscular com ciência. Progressão de carga planejada, execução supervisionada e estética que você constrói com método.</p>
+            <span class="text-[10px] font-bold text-gold/70 uppercase tracking-wider border border-gold/20 px-3 py-1 rounded-full">Online & Presencial</span>
+          </div>
+          <div class="bg-[#111] border border-[#222] rounded-2xl p-8 hover:border-gold/40 transition-colors" data-aos="fade-up" data-aos-delay="200">
+            <div class="w-14 h-14 rounded-xl bg-gold/10 flex items-center justify-center mb-6">
+              <i class="fa-solid fa-person-running text-gold text-2xl"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-3">Preparação TAF</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">Corrida, barra, flexão, abdominal — cada exigência do seu concurso periodizada do zero até o pico no dia da prova.</p>
+            <span class="text-[10px] font-bold text-gold/70 uppercase tracking-wider border border-gold/20 px-3 py-1 rounded-full">Online & Presencial</span>
+          </div>
+          <div class="bg-[#111] border border-[#222] rounded-2xl p-8 hover:border-gold/40 transition-colors" data-aos="fade-up" data-aos-delay="300">
+            <div class="w-14 h-14 rounded-xl bg-gold/10 flex items-center justify-center mb-6">
+              <i class="fa-solid fa-heart-pulse text-gold text-2xl"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-3">Musculação 60+</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">Mais disposição, menos dor, mais autonomia. Treino seguro e progressivo que devolve qualidade de vida.</p>
+            <span class="text-[10px] font-bold text-gold/70 uppercase tracking-wider border border-gold/20 px-3 py-1 rounded-full">Online & Presencial</span>
+          </div>
+          <div class="bg-[#111] border border-[#222] rounded-2xl p-8 hover:border-gold/40 transition-colors" data-aos="fade-up" data-aos-delay="400">
+            <div class="w-14 h-14 rounded-xl bg-gold/10 flex items-center justify-center mb-6">
+              <i class="fa-solid fa-shield-halved text-gold text-2xl"></i>
+            </div>
+            <h3 class="text-lg font-bold mb-3">Recuperação de Lesões</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">Volte mais forte do que estava antes. Fortalecimento, prevenção e retorno ao esporte com segurança.</p>
+            <span class="text-[10px] font-bold text-gold/70 uppercase tracking-wider border border-gold/20 px-3 py-1 rounded-full">Online & Presencial</span>
+          </div>
+        </div>
+
+        <div class="text-center" data-aos="fade-up">
+          <a href="https://wa.link/ybvk63"
+             target="_blank" rel="noopener"
+             class="inline-flex items-center gap-2 px-8 py-4 bg-gold text-black font-bold text-sm uppercase tracking-wider rounded-full hover:bg-gold-hover transition-all hover:-translate-y-0.5">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            Escolher Meu Programa
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTADOS -->
+    <section id="resultados" class="py-24 bg-[#0a0a0a]">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16" data-aos="fade-up">
+          <p class="text-xs font-bold text-gold uppercase tracking-widest mb-3">Resultados reais</p>
+          <h2 class="text-3xl sm:text-4xl font-black mb-4">Transformações dos Alunos</h2>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="resultado-card bg-[#111] border border-[#222] rounded-2xl overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+            <div class="relative aspect-square overflow-hidden">
+              <img src="./assets/resultado-1.png" alt="Resultado hipertrofia" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="resultado-tag">Hipertrofia</span>
+            </div>
+            <div class="p-5">
+              <h4 class="font-bold mb-1">Aluno R. — Hipertrofia</h4>
+              <p class="text-gray-400 text-sm">Ganho expressivo de massa e definição muscular</p>
+            </div>
+          </div>
+          <div class="resultado-card bg-[#111] border border-[#222] rounded-2xl overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+            <div class="relative aspect-square overflow-hidden">
+              <img src="./assets/resultado-2.png" alt="Resultado recomposição" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="resultado-tag">Recomposição</span>
+            </div>
+            <div class="p-5">
+              <h4 class="font-bold mb-1">Aluna A. — Recomposição</h4>
+              <p class="text-gray-400 text-sm">Definição, postura melhorada e ganho de força</p>
+            </div>
+          </div>
+          <div class="resultado-card bg-[#111] border border-[#222] rounded-2xl overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+            <div class="relative aspect-square overflow-hidden">
+              <img src="./assets/resultado-3.png" alt="Resultado emagrecimento" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="resultado-tag">Emagrecimento</span>
+            </div>
+            <div class="p-5">
+              <h4 class="font-bold mb-1">David — Perda de Gordura</h4>
+              <p class="text-gray-400 text-sm">Transformação completa com protocolo LB Performance</p>
+            </div>
+          </div>
+          <div class="resultado-card bg-[#111] border border-[#222] rounded-2xl overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+            <div class="relative aspect-square overflow-hidden">
+              <img src="./assets/resultado-4.png" alt="Resultado definição" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="resultado-tag">Definição</span>
+            </div>
+            <div class="p-5">
+              <h4 class="font-bold mb-1">Aluno M. — Definição</h4>
+              <p class="text-gray-400 text-sm">Transformação corporal com método e consistência</p>
+            </div>
+          </div>
+          <div class="resultado-card bg-[#111] border border-[#222] rounded-2xl overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+            <div class="relative aspect-square overflow-hidden">
+              <img src="./assets/resultado-5.png" alt="Resultado bulking" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="resultado-tag">Bulking</span>
+            </div>
+            <div class="p-5">
+              <h4 class="font-bold mb-1">Bulking Lean — +9kg</h4>
+              <p class="text-gray-400 text-sm">De 81kg para 90kg com qualidade muscular</p>
+            </div>
+          </div>
+          <div class="bg-[#111] border border-gold/20 rounded-2xl p-8 flex flex-col items-center justify-center text-center" data-aos="fade-up" data-aos-delay="300">
+            <i class="fa-solid fa-star text-gold text-3xl mb-4"></i>
+            <p class="text-sm text-gray-400 leading-relaxed mb-6">Todos os casos são de alunos reais com acompanhamento direto de Lucas Brito.</p>
+            <a href="https://wa.link/ybvk63"
+               target="_blank" rel="noopener"
+               class="px-6 py-3 bg-gold text-black text-xs font-bold uppercase tracking-wider rounded-full hover:bg-gold-hover transition-colors">
+              Quero minha transformação
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="py-24 bg-[#0f0f0f]">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16" data-aos="fade-up">
+          <p class="text-xs font-bold text-gold uppercase tracking-widest mb-3">O que dizem os alunos</p>
+          <h2 class="text-3xl sm:text-4xl font-black mb-4">Depoimentos Reais</h2>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="depoimento-card bg-[#111] border border-[#222] rounded-2xl p-8" data-aos="fade-up" data-aos-delay="100">
+            <div class="flex gap-1 mb-4">
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+            </div>
+            <p class="text-gray-300 text-sm leading-relaxed mb-6">"Cheguei ao Lucas com uma lesão no joelho achando que não voltaria a jogar futebol. Com o acompanhamento dele, me recuperei e hoje estou mais forte do que antes."</p>
+            <div class="flex items-center gap-3">
+              <div class="depoimento-avatar"><span class="text-gold font-bold text-sm">J</span></div>
+              <div>
+                <div class="font-bold text-sm">Joaquim</div>
+                <div class="text-xs text-gray-500">28 anos · Recuperação de Lesão</div>
+              </div>
+            </div>
+          </div>
+          <div class="depoimento-card bg-[#111] border border-[#222] rounded-2xl p-8" data-aos="fade-up" data-aos-delay="200">
+            <div class="flex gap-1 mb-4">
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+            </div>
+            <p class="text-gray-300 text-sm leading-relaxed mb-6">"Treinava há anos sem resultado. O Lucas montou um plano específico para mim e em 3 meses já via diferença no espelho e nos exames."</p>
+            <div class="flex items-center gap-3">
+              <div class="depoimento-avatar"><span class="text-gold font-bold text-sm">A</span></div>
+              <div>
+                <div class="font-bold text-sm">Ana</div>
+                <div class="text-xs text-gray-500">34 anos · Recomposição Corporal</div>
+              </div>
+            </div>
+          </div>
+          <div class="depoimento-card bg-[#111] border border-[#222] rounded-2xl p-8" data-aos="fade-up" data-aos-delay="300">
+            <div class="flex gap-1 mb-4">
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+              <i class="fa-solid fa-star text-gold text-sm"></i>
+            </div>
+            <p class="text-gray-300 text-sm leading-relaxed mb-6">"Com mais de 60 anos eu tinha medo de malhar com peso. A musculação me deu qualidade de vida, disposição. Durmo melhor e tenho menos dor no corpo."</p>
+            <div class="flex items-center gap-3">
+              <div class="depoimento-avatar"><span class="text-gold font-bold text-sm">C</span></div>
+              <div>
+                <div class="font-bold text-sm">Seu Carlos</div>
+                <div class="text-xs text-gray-500">67 anos · Musculação 60+</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section id="contato" class="py-24 bg-[#0a0a0a] relative overflow-hidden">
+      <div class="cta-bg-decoration absolute inset-0 pointer-events-none"></div>
+      <div class="relative z-10 max-w-3xl mx-auto px-4 text-center" data-aos="fade-up">
+        <span class="inline-flex items-center gap-2 px-4 py-2 bg-gold/10 border border-gold/30 rounded-full text-xs font-bold text-gold uppercase tracking-widest mb-8">
+          <i class="fa-solid fa-fire-flame-curved"></i> Vagas Limitadas
+        </span>
+        <h2 class="text-3xl sm:text-5xl font-black mb-6 leading-tight">
+          Pronto para Transformar<br />
+          <span class="text-gold">Seu Corpo de Verdade?</span>
+        </h2>
+        <p class="text-gray-400 leading-relaxed mb-10 max-w-xl mx-auto">
+          Lucas atende um número reduzido de alunos por mês para garantir atenção individual a cada um. Se você chegou até aqui, é porque está pronto. As vagas não esperam.
+        </p>
+        <a href="https://wa.link/ybvk63"
+           target="_blank" rel="noopener"
+           class="cta-whatsapp-final inline-flex items-center gap-3 px-10 py-5 bg-[#25D366] text-white font-bold text-base uppercase tracking-wider rounded-full hover:bg-[#1ebe5d] transition-colors">
+          <i class="fa-brands fa-whatsapp text-2xl"></i>
+          Garantir Minha Vaga Agora
+        </a>
+        <div class="flex flex-wrap justify-center gap-6 mt-10">
+          <div class="trust-badge"><i class="fa-solid fa-lock text-gold"></i> Dados protegidos</div>
+          <div class="trust-badge"><i class="fa-solid fa-bolt text-gold"></i> Resposta rápida</div>
+          <div class="trust-badge"><i class="fa-solid fa-handshake text-gold"></i> Sem compromisso inicial</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-24 bg-[#0f0f0f]">
+      <div class="max-w-3xl mx-auto px-4">
+        <div class="text-center mb-16" data-aos="fade-up">
+          <p class="text-xs font-bold text-gold uppercase tracking-widest mb-3">Dúvidas frequentes</p>
+          <h2 class="text-3xl sm:text-4xl font-black mb-4">Perguntas Frequentes</h2>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="space-y-4">
+          <div class="faq-item border border-[#222] rounded-2xl overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+            <button class="faq-btn w-full flex items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-sm" type="button">
+              Atende online ou presencial?
+              <i class="faq-icon fa-solid fa-plus text-gold flex-shrink-0"></i>
+            </button>
+            <div class="faq-answer hidden px-6 pb-5 text-gray-400 text-sm leading-relaxed">
+              Atendo nas duas modalidades. Para alunos locais, o presencial permite correção em tempo real. Para quem está em outra cidade, a consultoria online é igualmente eficiente com planos detalhados e acompanhamento por vídeo e mensagem.
+            </div>
+          </div>
+          <div class="faq-item border border-[#222] rounded-2xl overflow-hidden" data-aos="fade-up" data-aos-delay="150">
+            <button class="faq-btn w-full flex items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-sm" type="button">
+              Preciso ter experiência para começar?
+              <i class="faq-icon fa-solid fa-plus text-gold flex-shrink-0"></i>
+            </button>
+            <div class="faq-answer hidden px-6 pb-5 text-gray-400 text-sm leading-relaxed">
+              Não. Trabalho com iniciantes e alunos avançados. Para quem está começando, a atenção à execução e progressão gradual é ainda maior. O treino é 100% adaptado ao seu nível atual.
+            </div>
+          </div>
+          <div class="faq-item border border-[#222] rounded-2xl overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+            <button class="faq-btn w-full flex items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-sm" type="button">
+              O treino para idosos é seguro?
+              <i class="faq-icon fa-solid fa-plus text-gold flex-shrink-0"></i>
+            </button>
+            <div class="faq-answer hidden px-6 pb-5 text-gray-400 text-sm leading-relaxed">
+              Sim. A progressão é gradual, as cargas são adaptadas e toda atenção é voltada para segurança articular, mobilidade e prevenção de quedas e lesões.
+            </div>
+          </div>
+          <div class="faq-item border border-[#222] rounded-2xl overflow-hidden" data-aos="fade-up" data-aos-delay="250">
+            <button class="faq-btn w-full flex items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-sm" type="button">
+              Como funciona a preparação para o TAF?
+              <i class="faq-icon fa-solid fa-plus text-gold flex-shrink-0"></i>
+            </button>
+            <div class="faq-answer hidden px-6 pb-5 text-gray-400 text-sm leading-relaxed">
+              Monto um plano baseado nas exigências específicas do seu concurso. O processo inclui testes simulados, periodização com fases de base, desenvolvimento e peak para o dia da prova.
+            </div>
+          </div>
+          <div class="faq-item border border-[#222] rounded-2xl overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+            <button class="faq-btn w-full flex items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-sm" type="button">
+              Em quanto tempo vejo resultados?
+              <i class="faq-icon fa-solid fa-plus text-gold flex-shrink-0"></i>
+            </button>
+            <div class="faq-answer hidden px-6 pb-5 text-gray-400 text-sm leading-relaxed">
+              Alunos que seguem o plano corretamente percebem mudanças visíveis entre 4 e 12 semanas. Resultados de composição corporal mais significativos aparecem entre 3 e 6 meses de acompanhamento contínuo.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0a0a0a] pt-16 pb-8">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid md:grid-cols-3 gap-12 mb-12">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-12 h-12 rounded-full border-2 border-gold overflow-hidden flex-shrink-0">
+              <img src="./assets/IMG_8060.JPG" alt="Logo Lucas Brito" class="w-full h-full object-cover" loading="lazy" />
+            </div>
+            <div>
+              <div class="font-black text-base">Lucas Brito</div>
+              <div class="text-xs text-gray-500">Personal Trainer & Preparador Físico</div>
+            </div>
+          </div>
+          <p class="text-gray-500 text-sm leading-relaxed mb-5">CREF: 007206-G/MA<br />O trabalho devolve.</p>
+          <div class="flex gap-3">
+            <a href="https://www.instagram.com/lucasbrito_98/" target="_blank" rel="noopener"
+               class="footer-link w-9 h-9 border border-[#333] rounded-full flex items-center justify-center hover:border-gold transition-colors" aria-label="Instagram pessoal">
+              <i class="fa-brands fa-instagram text-sm"></i>
+            </a>
+            <a href="https://wa.link/ybvk63" target="_blank" rel="noopener"
+               class="footer-link w-9 h-9 border border-[#333] rounded-full flex items-center justify-center hover:border-gold transition-colors" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp text-sm"></i>
+            </a>
+            <a href="https://www.instagram.com/lb.performace/" target="_blank" rel="noopener"
+               class="footer-link w-9 h-9 border border-[#333] rounded-full flex items-center justify-center hover:border-gold transition-colors" aria-label="Instagram LB Performance">
+              <i class="fa-brands fa-instagram text-sm"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-sm font-bold uppercase tracking-widest text-gold mb-4">Especialidades</h3>
+          <ul class="space-y-2 text-sm text-gray-500">
+            <li>Hipertrofia & Recomposição Corporal</li>
+            <li>Preparação para TAF</li>
+            <li>Musculação para Idosos (60+)</li>
+            <li>Recuperação de Lesões</li>
+            <li>Condicionamento Físico</li>
+            <li>Preparação para Atletas</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-sm font-bold uppercase tracking-widest text-gold mb-4">Contato & Redes</h3>
+          <ul class="space-y-3 text-sm">
+            <li>
+              <a href="https://wa.link/ybvk63" target="_blank" rel="noopener" class="footer-link flex items-center gap-2">
+                <i class="fa-brands fa-whatsapp text-gold"></i> (99) 9116-0983
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/lucasbrito_98/" target="_blank" rel="noopener" class="footer-link flex items-center gap-2">
+                <i class="fa-brands fa-instagram text-gold"></i> @lucasbrito_98
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/lb.performace/" target="_blank" rel="noopener" class="footer-link flex items-center gap-2">
+                <i class="fa-brands fa-instagram text-gold"></i> @lb.performace
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-[#1a1a1a] pt-8 text-center text-xs text-gray-600">
+        <p>© 2026 Lucas Brito · CREF 007206-G/MA · Personal Trainer & Preparador Físico</p>
+        <p class="mt-1">Treino inteligente. Resultado real.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
